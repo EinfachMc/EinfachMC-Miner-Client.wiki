@@ -1,1 +1,0 @@
-Es ist der EinfachMC Miner-Client xDD
