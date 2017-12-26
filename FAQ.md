@@ -9,9 +9,10 @@
 # Wie benutze ich die Erweiterung?
 
      1. Downloade die Erweiterung von https://github.com/EinfachMc/EinfachMC-Miner-Client/releases 
-     2. Öffne in deinem Browser chrome://extensions
-     3. Ziehe anschließend den entpackten Ordner oder die .crx Datei in deinen Browser
+     2. Öffne in deinem Browser chrome://extensions 
+     3.1 Für Chrome entpackst du die Zip-Datei und ziehst den enthaltenen Ordner in den Browser.
+     3.2 Für Opera kannst du entweder Schritt 3.1 befolgen, oder die .nex Datei in die Browser ziehen.
 # Warum gibt es die Erweiterung?
 
-     Die Erweiterung wurde entwickelt, damit man nicht immer die Miner-Website(http://einfachmc.de/miner.html) öffnen 
+     Die Erweiterung wurde entwickelt, damit man nicht immer die Miner-Website (http://einfachmc.de/miner.html) öffnen 
      muss.
